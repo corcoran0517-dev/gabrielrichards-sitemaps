@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://www.gabrielrichards.com/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://www.gabrielrichards.com/about</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.gabrielrichards.com/finished-projects</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Finished Projects Galleries -->
+  <url>
+    <loc>https://www.gabrielrichards.com/finished-projects#reflection-pointe</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.gabrielrichards.com/finished-projects#woodland-bay</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.gabrielrichards.com/finished-projects#misty-waters</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.gabrielrichards.com/finished-projects#retreat-at-sunset-ridge</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.gabrielrichards.com/references</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.gabrielrichards.com/warranty</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.gabrielrichards.com/contact</loc>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
