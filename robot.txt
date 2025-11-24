@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://github.com/corcoran0517-dev/gabrielrichards-sitemaps.git/sitemap.xml
